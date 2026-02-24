@@ -1,0 +1,46 @@
+
+.infoBox {
+  margin-top: 15px;
+}
+
+
+.weather-card {
+  border-radius: 18px !important;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+.weather-image {
+  height: 180px;
+}
+
+.city-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+
+.weather-details {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 15px 0;
+  text-align: center;
+}
+
+.weather-details div span {
+  display: block;
+  font-size: 12px;
+  color: gray;
+}
+
+.weather-details div strong {
+  font-size: 16px;
+}
+
+.weather-desc {
+  text-align: center;
+  color: #555;
+}

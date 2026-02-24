@@ -1,0 +1,30 @@
+.searchBox {
+  margin-bottom: 10px;
+}
+
+/* Form alignment */
+.search-form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+/* Input */
+.search-input {
+  width: 180px;
+}
+
+/* Button */
+.search-btn {
+  border-radius: 10px !important;
+  padding: 6px 18px !important;
+  font-weight: 600 !important;
+}
+
+/* Error */
+.error-text {
+  margin-top: 8px;
+  color: #d32f2f;
+  font-size: 14px;
+  text-align: center;
+}

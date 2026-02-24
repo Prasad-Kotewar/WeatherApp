@@ -1,0 +1,72 @@
+
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.5s ease;
+  font-family: "Segoe UI", sans-serif;
+}
+
+
+.app.sunny {
+  background: linear-gradient(135deg, #fbc531, #f5f6fa);
+}
+
+.app.rainy {
+  background: linear-gradient(135deg, #4b79a1, #283e51);
+}
+
+.app.cold {
+  background: linear-gradient(135deg, #74b9ff, #e0e5e9);
+}
+
+
+ .app.dark.sunny {
+  background: linear-gradient(135deg, #2f3640, #353b48);
+}
+
+.app.dark.rainy {
+  background: linear-gradient(135deg, #1e272e, #485460);
+}
+
+.app.dark.cold {
+  background: linear-gradient(135deg, #2d3436, #636e72);
+} 
+
+
+.weather-container {
+  width: 360px;
+  padding: 25px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+  transition: background 0.3s ease;
+}
+
+
+.app.dark .weather-container {
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+}
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.header h1 {
+  font-size: 22px;
+}
+
+
+.mode-toggle {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
